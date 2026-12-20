@@ -1,0 +1,82 @@
+{
+  "scope": "Entirely synthetic; not loss prevention or real-world accuracy",
+  "train_seed": 101,
+  "calibration_seed": 202,
+  "threshold": 0.46,
+  "tests": {
+    "301": {
+      "scenario": "baseline",
+      "policy_hold_or_block": {
+        "n": 8000,
+        "fraud": 290,
+        "tp": 221,
+        "fp": 865,
+        "fn": 69,
+        "tn": 6845,
+        "recall": 0.7621,
+        "precision": 0.2035,
+        "false_positive_rate": 0.1122
+      },
+      "policy_hard_block_only": {
+        "n": 8000,
+        "fraud": 290,
+        "tp": 73,
+        "fp": 306,
+        "fn": 217,
+        "tn": 7404,
+        "recall": 0.2517,
+        "precision": 0.1926,
+        "false_positive_rate": 0.0397
+      },
+      "logistic_research_candidate": {
+        "n": 8000,
+        "fraud": 290,
+        "tp": 260,
+        "fp": 643,
+        "fn": 30,
+        "tn": 7067,
+        "recall": 0.8966,
+        "precision": 0.2879,
+        "false_positive_rate": 0.0834
+      },
+      "logistic_average_precision": 0.7918
+    },
+    "303": {
+      "scenario": "distribution shift",
+      "policy_hold_or_block": {
+        "n": 8000,
+        "fraud": 311,
+        "tp": 172,
+        "fp": 819,
+        "fn": 139,
+        "tn": 6870,
+        "recall": 0.5531,
+        "precision": 0.1736,
+        "false_positive_rate": 0.1065
+      },
+      "policy_hard_block_only": {
+        "n": 8000,
+        "fraud": 311,
+        "tp": 48,
+        "fp": 274,
+        "fn": 263,
+        "tn": 7415,
+        "recall": 0.1543,
+        "precision": 0.1491,
+        "false_positive_rate": 0.0356
+      },
+      "logistic_research_candidate": {
+        "n": 8000,
+        "fraud": 311,
+        "tp": 249,
+        "fp": 573,
+        "fn": 62,
+        "tn": 7116,
+        "recall": 0.8006,
+        "precision": 0.3029,
+        "false_positive_rate": 0.0745
+      },
+      "logistic_average_precision": 0.6463
+    }
+  }
+}
