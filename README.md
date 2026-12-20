@@ -1,5 +1,11 @@
 # Project Aegis
 
+## Learning notebook and production pathway
+
+[Start here: context, theory, method selection and executed examples](notebooks/Project_Context_and_Methods.ipynb) · [Production readiness and release guide](docs/PRODUCTION_READINESS.md) · [Automated notebook checks](https://github.com/samuel6183/project-aegis/actions/workflows/learning-notebook.yml)
+
+Open the notebook in GitHub or run it in Jupyter from the repository root. For code-only verification: `python -m pip install -r requirements-learning.txt` then `python scripts/check_learning_notebook.py`. Existing research, application code and deployment settings are preserved. The new notebook tests do not certify live production.
+
 [![Aegis verification](https://github.com/samuel6183/project-aegis/actions/workflows/test.yml/badge.svg)](https://github.com/samuel6183/project-aegis/actions/workflows/test.yml)
 ## Crypto asset protection — pre-withdrawal risk lab
 **Author: Samuel Ndungu | Independent data engineering & financial crime prevention project**
